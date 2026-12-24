@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.csv text eol=lf
+*.png binary
+*.jpg binary
+*.woff2 binary
+web/font.css linguist-vendored=true
+docs/*-run.json linguist-generated=true
+docs/reference-report.json linguist-generated=true
+samples/market-history.json linguist-generated=true

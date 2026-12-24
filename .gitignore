@@ -1,0 +1,32 @@
+# Python environment and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Native build outputs
+/calculator/target/
+/bin/
+
+# Local user data and model downloads
+/data/
+/models/*.gguf
+/models/*.download
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+
+# Local settings and credentials
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+.idea/
+.vscode/
+.taste-skill/
+.openai/

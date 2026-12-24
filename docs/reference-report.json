@@ -1,0 +1,3369 @@
+{
+  "input_rows": 60,
+  "calculated": 59,
+  "rejected": [
+    {
+      "row": 51,
+      "deal_id": "50",
+      "message": "sub_floor_limit_interest_rate выше cap_limit_interest_rate"
+    }
+  ],
+  "passed": 11,
+  "rows": [
+    {
+      "id": "1",
+      "type": "ANN",
+      "rate_type": "FIXED",
+      "max_difference": 7.230000000000018,
+      "passed": false,
+      "matched_dates": 107,
+      "examples": [
+        {
+          "date": "2024-01-11",
+          "expected": {
+            "interest": 33626.3,
+            "principal": 11519.26,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 33629.27,
+            "principal": 11516.28,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 2.9799999999995634
+        },
+        {
+          "date": "2024-02-11",
+          "expected": {
+            "interest": 33498.67,
+            "principal": 11646.89,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 33498.69,
+            "principal": 11646.86,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 0.029999999998835847
+        },
+        {
+          "date": "2024-05-11",
+          "expected": {
+            "interest": 32203.95,
+            "principal": 12941.61,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 32203.97,
+            "principal": 12941.58,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 0.030000000000654836
+        },
+        {
+          "date": "2024-07-11",
+          "expected": {
+            "interest": 32061.16,
+            "principal": 13084.4,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 32061.18,
+            "principal": 13084.37,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 0.029999999998835847
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "2",
+      "type": "ANN",
+      "rate_type": "FIXED",
+      "max_difference": 0.01999999999998181,
+      "passed": true,
+      "matched_dates": 5,
+      "examples": [],
+      "warnings": []
+    },
+    {
+      "id": "3",
+      "type": "ANN",
+      "rate_type": "FIXED",
+      "max_difference": 0.00999999999476131,
+      "passed": true,
+      "matched_dates": 12,
+      "examples": [],
+      "warnings": []
+    },
+    {
+      "id": "4",
+      "type": "ANN",
+      "rate_type": "FIXED",
+      "max_difference": 52.80999999999949,
+      "passed": false,
+      "matched_dates": 114,
+      "examples": [
+        {
+          "date": "2024-01-30",
+          "expected": {
+            "interest": 30975.31,
+            "principal": 79.25,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 30978.05,
+            "principal": 76.51,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 2.739999999999995
+        },
+        {
+          "date": "2024-02-29",
+          "expected": {
+            "interest": 29972.74,
+            "principal": 1081.82,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 29972.77,
+            "principal": 1081.79,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 0.029999999999972715
+        },
+        {
+          "date": "2024-03-30",
+          "expected": {
+            "interest": 29962.99,
+            "principal": 1091.57,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 29963.02,
+            "principal": 1091.54,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 0.029999999999972715
+        },
+        {
+          "date": "2024-04-30",
+          "expected": {
+            "interest": 30951.59,
+            "principal": 102.98,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 30951.61,
+            "principal": 102.95,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 0.030000000000001137
+        }
+      ],
+      "warnings": [
+        "Проценты выше расчётного аннуитета: в этом периоде платятся проценты, погашение тела равно нулю"
+      ]
+    },
+    {
+      "id": "5",
+      "type": "ANN",
+      "rate_type": "FIXED",
+      "max_difference": 0.0,
+      "passed": true,
+      "matched_dates": 1,
+      "examples": [],
+      "warnings": []
+    },
+    {
+      "id": "6",
+      "type": "RGM",
+      "rate_type": "FIXED",
+      "max_difference": 0.02000000001862645,
+      "passed": true,
+      "matched_dates": 6,
+      "examples": [],
+      "warnings": []
+    },
+    {
+      "id": "7",
+      "type": "RGM",
+      "rate_type": "FIXED",
+      "max_difference": 2.360000000000582,
+      "passed": false,
+      "matched_dates": 35,
+      "examples": [
+        {
+          "date": "2024-01-31",
+          "expected": {
+            "interest": 26717.34,
+            "principal": 143380.43,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 26719.7,
+            "principal": 143380.43,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 2.360000000000582
+        },
+        {
+          "date": "2025-01-31",
+          "expected": {
+            "interest": 12177.52,
+            "principal": 143380.43,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 12176.44,
+            "principal": 143380.43,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 1.0799999999999272
+        },
+        {
+          "date": "2025-10-31",
+          "expected": {
+            "interest": 1217.75,
+            "principal": 143380.43,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 1217.75,
+            "principal": 143380.59,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 0.16000000000349246
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "8",
+      "type": "SIMPLE",
+      "rate_type": "FIXED",
+      "max_difference": 0.0,
+      "passed": true,
+      "matched_dates": 8,
+      "examples": [],
+      "warnings": []
+    },
+    {
+      "id": "9",
+      "type": "SIMPLE",
+      "rate_type": "FIXED",
+      "max_difference": 0.0,
+      "passed": true,
+      "matched_dates": 9,
+      "examples": [],
+      "warnings": []
+    },
+    {
+      "id": "10",
+      "type": "SIMPLE",
+      "rate_type": "FIXED",
+      "max_difference": 0.0,
+      "passed": true,
+      "matched_dates": 5,
+      "examples": [],
+      "warnings": []
+    },
+    {
+      "id": "11",
+      "type": "SIMPLE",
+      "rate_type": "FIXED",
+      "max_difference": 0.0,
+      "passed": true,
+      "matched_dates": 5,
+      "examples": [],
+      "warnings": []
+    },
+    {
+      "id": "12",
+      "type": "SIMPLE",
+      "rate_type": "FLOAT",
+      "max_difference": 333151.8099999996,
+      "passed": false,
+      "matched_dates": 3,
+      "examples": [
+        {
+          "date": "2023-06-27",
+          "expected": {
+            "interest": 4187467.85,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 4202791.98,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 15324.130000000354
+        },
+        {
+          "date": "2023-09-27",
+          "expected": {
+            "interest": 3026752.89,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 3108923.87,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 82170.97999999998
+        },
+        {
+          "date": "2023-12-27",
+          "expected": {
+            "interest": 3054611.12,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 3075131.22,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 20520.100000000093
+        },
+        {
+          "date": "2024-03-27",
+          "expected": {
+            "interest": 3076397.86,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 3067190.87,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 9206.989999999758
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "13",
+      "type": "SIMPLE",
+      "rate_type": "FLOAT",
+      "max_difference": 333151.8099999996,
+      "passed": false,
+      "matched_dates": 3,
+      "examples": [
+        {
+          "date": "2023-06-27",
+          "expected": {
+            "interest": 3752556.43,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 3767880.56,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 15324.129999999888
+        },
+        {
+          "date": "2023-09-27",
+          "expected": {
+            "interest": 3026752.89,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 3108923.87,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 82170.97999999998
+        },
+        {
+          "date": "2023-12-27",
+          "expected": {
+            "interest": 3054611.12,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 3075131.22,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 20520.100000000093
+        },
+        {
+          "date": "2024-03-27",
+          "expected": {
+            "interest": 3076397.86,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 3067190.87,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 9206.989999999758
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "14",
+      "type": "RGM",
+      "rate_type": "FLOAT",
+      "max_difference": 52.13999999999987,
+      "passed": false,
+      "matched_dates": 1,
+      "examples": [
+        {
+          "date": "2022-10-09",
+          "expected": {
+            "interest": 2326.46,
+            "principal": 60290.79,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 2378.6,
+            "principal": 60290.79,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 52.13999999999987
+        },
+        {
+          "date": "2022-11-09",
+          "expected": {
+            "interest": 1803.01,
+            "principal": 60290.79,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 1843.41,
+            "principal": 60290.79,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 40.40000000000009
+        },
+        {
+          "date": "2022-12-09",
+          "expected": {
+            "interest": 1163.23,
+            "principal": 60290.79,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 1189.3,
+            "principal": 60290.79,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 26.069999999999936
+        },
+        {
+          "date": "2023-01-09",
+          "expected": {
+            "interest": 598.53,
+            "principal": 60290.79,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 614.47,
+            "principal": 60290.78,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 15.940000000000055
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "15",
+      "type": "RGM",
+      "rate_type": "FLOAT",
+      "max_difference": 40.36000000000013,
+      "passed": false,
+      "matched_dates": 1,
+      "examples": [
+        {
+          "date": "2022-10-09",
+          "expected": {
+            "interest": 2362.96,
+            "principal": 60290.79,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 2378.6,
+            "principal": 60290.79,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 15.639999999999873
+        },
+        {
+          "date": "2022-11-09",
+          "expected": {
+            "interest": 1803.05,
+            "principal": 60290.79,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 1843.41,
+            "principal": 60290.79,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 40.36000000000013
+        },
+        {
+          "date": "2022-12-09",
+          "expected": {
+            "interest": 1162.0,
+            "principal": 60290.79,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 1189.3,
+            "principal": 60290.79,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 27.299999999999955
+        },
+        {
+          "date": "2023-01-09",
+          "expected": {
+            "interest": 598.58,
+            "principal": 60290.79,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 614.47,
+            "principal": 60290.78,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 15.889999999999986
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "16",
+      "type": "RGM",
+      "rate_type": "FLOAT",
+      "max_difference": 25.99000000000001,
+      "passed": false,
+      "matched_dates": 2,
+      "examples": [
+        {
+          "date": "2022-11-09",
+          "expected": {
+            "interest": 1831.72,
+            "principal": 60290.79,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 1843.41,
+            "principal": 60290.79,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 11.690000000000055
+        },
+        {
+          "date": "2022-12-09",
+          "expected": {
+            "interest": 1163.31,
+            "principal": 60290.79,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 1189.3,
+            "principal": 60290.79,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 25.99000000000001
+        },
+        {
+          "date": "2023-01-09",
+          "expected": {
+            "interest": 600.08,
+            "principal": 60290.79,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 614.47,
+            "principal": 60290.78,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 14.389999999999986
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "17",
+      "type": "RGM",
+      "rate_type": "FLOAT",
+      "max_difference": 179.8700000000008,
+      "passed": false,
+      "matched_dates": 7,
+      "examples": [
+        {
+          "date": "2022-09-30",
+          "expected": {
+            "interest": 15387.23,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 15486.3,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 99.06999999999971
+        },
+        {
+          "date": "2022-10-30",
+          "expected": {
+            "interest": 12833.83,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 13013.7,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 179.8700000000008
+        },
+        {
+          "date": "2022-11-30",
+          "expected": {
+            "interest": 11289.14,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 11452.05,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 162.90999999999985
+        },
+        {
+          "date": "2022-12-30",
+          "expected": {
+            "interest": 8967.4,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 9109.59,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 142.1900000000005
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "18",
+      "type": "RGM",
+      "rate_type": "FLOAT",
+      "max_difference": 67.01000000000022,
+      "passed": false,
+      "matched_dates": 1,
+      "examples": [
+        {
+          "date": "2022-10-01",
+          "expected": {
+            "interest": 3881.8,
+            "principal": 100000.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 3945.21,
+            "principal": 100000.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 63.409999999999854
+        },
+        {
+          "date": "2022-11-01",
+          "expected": {
+            "interest": 2990.52,
+            "principal": 100000.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 3057.53,
+            "principal": 100000.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 67.01000000000022
+        },
+        {
+          "date": "2022-12-01",
+          "expected": {
+            "interest": 1929.37,
+            "principal": 100000.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 1972.6,
+            "principal": 100000.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 43.23000000000002
+        },
+        {
+          "date": "2023-01-01",
+          "expected": {
+            "interest": 993.79,
+            "principal": 100000.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 1019.18,
+            "principal": 100000.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 25.389999999999986
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "19",
+      "type": "RGM",
+      "rate_type": "FLOAT",
+      "max_difference": 86.47000000000025,
+      "passed": false,
+      "matched_dates": 1,
+      "examples": [
+        {
+          "date": "2022-10-01",
+          "expected": {
+            "interest": 3858.74,
+            "principal": 100000.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 3945.21,
+            "principal": 100000.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 86.47000000000025
+        },
+        {
+          "date": "2022-11-01",
+          "expected": {
+            "interest": 2990.52,
+            "principal": 100000.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 3057.53,
+            "principal": 100000.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 67.01000000000022
+        },
+        {
+          "date": "2022-12-01",
+          "expected": {
+            "interest": 1929.37,
+            "principal": 100000.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 1972.6,
+            "principal": 100000.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 43.23000000000002
+        },
+        {
+          "date": "2023-01-01",
+          "expected": {
+            "interest": 993.23,
+            "principal": 100000.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 1019.18,
+            "principal": 100000.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 25.949999999999932
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "20",
+      "type": "SIMPLE",
+      "rate_type": "FLOAT",
+      "max_difference": 3337.0399999998044,
+      "passed": false,
+      "matched_dates": 1,
+      "examples": [
+        {
+          "date": "2022-10-28",
+          "expected": {
+            "interest": 11196.29,
+            "principal": -11196.29,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 11430.1,
+            "principal": -11430.1,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 233.8099999999995
+        },
+        {
+          "date": "2022-11-28",
+          "expected": {
+            "interest": 11664.61,
+            "principal": -11664.61,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 11927.6,
+            "principal": -11927.6,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 262.9899999999998
+        },
+        {
+          "date": "2022-12-28",
+          "expected": {
+            "interest": 11363.56,
+            "principal": -11363.56,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 11660.48,
+            "principal": -11660.48,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 296.9200000000001
+        },
+        {
+          "date": "2023-01-28",
+          "expected": {
+            "interest": 11830.73,
+            "principal": -11830.73,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 12168.0,
+            "principal": -12168.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 337.27000000000044
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "21",
+      "type": "SIMPLE",
+      "rate_type": "FLOAT",
+      "max_difference": 34.960000000000036,
+      "passed": false,
+      "matched_dates": 0,
+      "examples": [
+        {
+          "date": "2022-09-30",
+          "expected": {
+            "interest": 1660.18,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 1674.86,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 14.679999999999836
+        },
+        {
+          "date": "2022-10-31",
+          "expected": {
+            "interest": 1695.73,
+            "principal": 52250.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 1730.69,
+            "principal": 52250.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 34.960000000000036
+        },
+        {
+          "date": "2022-11-30",
+          "expected": {
+            "interest": 1093.29,
+            "principal": 52250.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 1116.58,
+            "principal": 52250.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 23.289999999999964
+        },
+        {
+          "date": "2022-12-30",
+          "expected": {
+            "interest": 545.5,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 558.29,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 12.789999999999964
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "22",
+      "type": "SIMPLE",
+      "rate_type": "FLOAT",
+      "max_difference": 35.00999999999999,
+      "passed": false,
+      "matched_dates": 1,
+      "examples": [
+        {
+          "date": "2022-10-31",
+          "expected": {
+            "interest": 1695.68,
+            "principal": 52250.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 1730.69,
+            "principal": 52250.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 35.00999999999999
+        },
+        {
+          "date": "2022-11-30",
+          "expected": {
+            "interest": 1093.99,
+            "principal": 52250.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 1116.58,
+            "principal": 52250.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 22.589999999999918
+        },
+        {
+          "date": "2022-12-30",
+          "expected": {
+            "interest": 545.24,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 558.29,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 13.049999999999955
+        },
+        {
+          "date": "2023-01-09",
+          "expected": {
+            "interest": 181.75,
+            "principal": 52250.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 186.1,
+            "principal": 52250.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 4.349999999999994
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "23",
+      "type": "SIMPLE",
+      "rate_type": "FLOAT",
+      "max_difference": 35.00999999999999,
+      "passed": false,
+      "matched_dates": 1,
+      "examples": [
+        {
+          "date": "2022-10-31",
+          "expected": {
+            "interest": 1695.68,
+            "principal": 52250.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 1730.69,
+            "principal": 52250.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 35.00999999999999
+        },
+        {
+          "date": "2022-11-30",
+          "expected": {
+            "interest": 1093.99,
+            "principal": 52250.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 1116.58,
+            "principal": 52250.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 22.589999999999918
+        },
+        {
+          "date": "2022-12-30",
+          "expected": {
+            "interest": 545.24,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 558.29,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 13.049999999999955
+        },
+        {
+          "date": "2023-01-09",
+          "expected": {
+            "interest": 181.75,
+            "principal": 52250.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 186.1,
+            "principal": 52250.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 4.349999999999994
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "24",
+      "type": "SIMPLE",
+      "rate_type": "FLOAT",
+      "max_difference": 35.00999999999999,
+      "passed": false,
+      "matched_dates": 0,
+      "examples": [
+        {
+          "date": "2022-09-30",
+          "expected": {
+            "interest": 1673.73,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 1674.86,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 1.1299999999998818
+        },
+        {
+          "date": "2022-10-31",
+          "expected": {
+            "interest": 1695.68,
+            "principal": 52250.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 1730.69,
+            "principal": 52250.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 35.00999999999999
+        },
+        {
+          "date": "2022-11-30",
+          "expected": {
+            "interest": 1093.77,
+            "principal": 52250.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 1116.58,
+            "principal": 52250.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 22.809999999999945
+        },
+        {
+          "date": "2022-12-30",
+          "expected": {
+            "interest": 545.39,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 558.29,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 12.899999999999977
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "25",
+      "type": "SIMPLE",
+      "rate_type": "FLOAT",
+      "max_difference": 12.029999999999973,
+      "passed": false,
+      "matched_dates": 2,
+      "examples": [
+        {
+          "date": "2022-11-30",
+          "expected": {
+            "interest": 1104.55,
+            "principal": 52250.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 1116.58,
+            "principal": 52250.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 12.029999999999973
+        },
+        {
+          "date": "2022-12-30",
+          "expected": {
+            "interest": 546.26,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 558.29,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 12.029999999999973
+        },
+        {
+          "date": "2023-01-09",
+          "expected": {
+            "interest": 182.09,
+            "principal": 52250.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 186.1,
+            "principal": 52250.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 4.009999999999991
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "26",
+      "type": "SIMPLE",
+      "rate_type": "FLOAT",
+      "max_difference": 108.80000000000018,
+      "passed": false,
+      "matched_dates": 5,
+      "examples": [
+        {
+          "date": "2022-10-30",
+          "expected": {
+            "interest": 5269.28,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 5378.08,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 108.80000000000018
+        },
+        {
+          "date": "2022-12-14",
+          "expected": {
+            "interest": 2756.95,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 2813.7,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 56.75
+        },
+        {
+          "date": "2023-01-01",
+          "expected": {
+            "interest": 625.57,
+            "principal": 100000.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 641.1,
+            "principal": 100000.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 15.529999999999973
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "27",
+      "type": "SIMPLE",
+      "rate_type": "FLOAT",
+      "max_difference": 67.0,
+      "passed": false,
+      "matched_dates": 1,
+      "examples": [
+        {
+          "date": "2022-10-01",
+          "expected": {
+            "interest": 4227.86,
+            "principal": 100000.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 4273.97,
+            "principal": 100000.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 46.11000000000058
+        },
+        {
+          "date": "2022-11-01",
+          "expected": {
+            "interest": 3245.33,
+            "principal": 100000.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 3312.33,
+            "principal": 100000.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 67.0
+        },
+        {
+          "date": "2022-12-01",
+          "expected": {
+            "interest": 2093.89,
+            "principal": 100000.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 2136.99,
+            "principal": 100000.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 43.09999999999991
+        },
+        {
+          "date": "2023-01-01",
+          "expected": {
+            "interest": 1079.24,
+            "principal": 100000.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 1104.11,
+            "principal": 100000.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 24.86999999999989
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "28",
+      "type": "SIMPLE",
+      "rate_type": "FLOAT",
+      "max_difference": 86.46000000000004,
+      "passed": false,
+      "matched_dates": 1,
+      "examples": [
+        {
+          "date": "2022-10-01",
+          "expected": {
+            "interest": 4187.51,
+            "principal": 100000.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 4273.97,
+            "principal": 100000.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 86.46000000000004
+        },
+        {
+          "date": "2022-11-01",
+          "expected": {
+            "interest": 3245.32,
+            "principal": 100000.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 3312.33,
+            "principal": 100000.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 67.00999999999976
+        },
+        {
+          "date": "2022-12-01",
+          "expected": {
+            "interest": 2093.75,
+            "principal": 100000.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 2136.99,
+            "principal": 100000.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 43.23999999999978
+        },
+        {
+          "date": "2023-01-01",
+          "expected": {
+            "interest": 1078.16,
+            "principal": 100000.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 1104.11,
+            "principal": 100000.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 25.949999999999818
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "29",
+      "type": "SIMPLE",
+      "rate_type": "FLOAT",
+      "max_difference": 67.00999999999976,
+      "passed": false,
+      "matched_dates": 2,
+      "examples": [
+        {
+          "date": "2022-11-01",
+          "expected": {
+            "interest": 3245.32,
+            "principal": 100000.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 3312.33,
+            "principal": 100000.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 67.00999999999976
+        },
+        {
+          "date": "2022-12-01",
+          "expected": {
+            "interest": 2093.75,
+            "principal": 100000.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 2136.99,
+            "principal": 100000.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 43.23999999999978
+        },
+        {
+          "date": "2023-01-01",
+          "expected": {
+            "interest": 1078.16,
+            "principal": 100000.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 1104.11,
+            "principal": 100000.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 25.949999999999818
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "30",
+      "type": "SIMPLE",
+      "rate_type": "FLOAT",
+      "max_difference": 86.46000000000004,
+      "passed": false,
+      "matched_dates": 1,
+      "examples": [
+        {
+          "date": "2022-10-01",
+          "expected": {
+            "interest": 4187.51,
+            "principal": 100000.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 4273.97,
+            "principal": 100000.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 86.46000000000004
+        },
+        {
+          "date": "2022-11-01",
+          "expected": {
+            "interest": 3245.32,
+            "principal": 100000.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 3312.33,
+            "principal": 100000.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 67.00999999999976
+        },
+        {
+          "date": "2022-12-01",
+          "expected": {
+            "interest": 2093.75,
+            "principal": 100000.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 2136.99,
+            "principal": 100000.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 43.23999999999978
+        },
+        {
+          "date": "2023-01-01",
+          "expected": {
+            "interest": 1078.16,
+            "principal": 100000.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 1104.11,
+            "principal": 100000.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 25.949999999999818
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "31",
+      "type": "SIMPLE",
+      "rate_type": "FLOAT",
+      "max_difference": 112.23000000000047,
+      "passed": false,
+      "matched_dates": 2,
+      "examples": [
+        {
+          "date": "2022-11-01",
+          "expected": {
+            "interest": 5516.96,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 5520.55,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 3.5900000000001455
+        },
+        {
+          "date": "2022-12-01",
+          "expected": {
+            "interest": 5234.72,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 5342.47,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 107.75
+        },
+        {
+          "date": "2023-01-01",
+          "expected": {
+            "interest": 5408.32,
+            "principal": 500000.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 5520.55,
+            "principal": 500000.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 112.23000000000047
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "32",
+      "type": "SIMPLE",
+      "rate_type": "FLOAT",
+      "max_difference": 457.58000000000175,
+      "passed": false,
+      "matched_dates": 0,
+      "examples": [
+        {
+          "date": "2023-01-01",
+          "expected": {
+            "interest": 22446.53,
+            "principal": 500000.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 22904.11,
+            "principal": 500000.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 457.58000000000175
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "33",
+      "type": "SIMPLE",
+      "rate_type": "FLOAT",
+      "max_difference": 349.5,
+      "passed": false,
+      "matched_dates": 0,
+      "examples": [
+        {
+          "date": "2023-01-01",
+          "expected": {
+            "interest": 22554.61,
+            "principal": 500000.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 22904.11,
+            "principal": 500000.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 349.5
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "34",
+      "type": "SIMPLE",
+      "rate_type": "FLOAT",
+      "max_difference": 0.0,
+      "passed": true,
+      "matched_dates": 1,
+      "examples": [],
+      "warnings": []
+    },
+    {
+      "id": "35",
+      "type": "SIMPLE",
+      "rate_type": "FLOAT",
+      "max_difference": 401.40000000000146,
+      "passed": false,
+      "matched_dates": 0,
+      "examples": [
+        {
+          "date": "2023-01-01",
+          "expected": {
+            "interest": 22502.71,
+            "principal": 500000.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 22904.11,
+            "principal": 500000.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 401.40000000000146
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "36",
+      "type": "SIMPLE",
+      "rate_type": "FLOAT",
+      "max_difference": 0.0,
+      "passed": true,
+      "matched_dates": 1,
+      "examples": [],
+      "warnings": []
+    },
+    {
+      "id": "37",
+      "type": "SIMPLE",
+      "rate_type": "FLOAT",
+      "max_difference": 8360.599999999999,
+      "passed": false,
+      "matched_dates": 0,
+      "examples": [
+        {
+          "date": "2022-09-28",
+          "expected": {
+            "interest": 28744.16,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 20383.56,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 8360.599999999999
+        },
+        {
+          "date": "2022-10-28",
+          "expected": {
+            "interest": 19294.28,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 19726.03,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 431.75
+        },
+        {
+          "date": "2022-11-28",
+          "expected": {
+            "interest": 19925.5,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 20383.56,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 458.0600000000013
+        },
+        {
+          "date": "2022-12-28",
+          "expected": {
+            "interest": 19240.34,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 19726.03,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 485.6899999999987
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "38",
+      "type": "SIMPLE",
+      "rate_type": "FLOAT",
+      "max_difference": 8547.949999999997,
+      "passed": false,
+      "matched_dates": 1,
+      "examples": [
+        {
+          "date": "2022-09-28",
+          "expected": {
+            "interest": 28931.51,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 20383.56,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 8547.949999999997
+        },
+        {
+          "date": "2022-11-28",
+          "expected": {
+            "interest": 19938.21,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 20383.56,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 445.3500000000022
+        },
+        {
+          "date": "2022-12-28",
+          "expected": {
+            "interest": 19295.04,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 19726.03,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 430.98999999999796
+        },
+        {
+          "date": "2023-01-28",
+          "expected": {
+            "interest": 19831.67,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 20383.56,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 551.890000000003
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "39",
+      "type": "SIMPLE",
+      "rate_type": "FLOAT",
+      "max_difference": 8547.949999999997,
+      "passed": false,
+      "matched_dates": 0,
+      "examples": [
+        {
+          "date": "2022-09-28",
+          "expected": {
+            "interest": 28931.51,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 20383.56,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 8547.949999999997
+        },
+        {
+          "date": "2022-10-28",
+          "expected": {
+            "interest": 19322.52,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 19726.03,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 403.5099999999984
+        },
+        {
+          "date": "2022-11-28",
+          "expected": {
+            "interest": 19936.82,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 20383.56,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 446.7400000000016
+        },
+        {
+          "date": "2022-12-28",
+          "expected": {
+            "interest": 19293.69,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 19726.03,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 432.34000000000015
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "40",
+      "type": "SIMPLE",
+      "rate_type": "FLOAT",
+      "max_difference": 19984.510000000002,
+      "passed": false,
+      "matched_dates": 1,
+      "examples": [
+        {
+          "date": "2022-10-14",
+          "expected": {
+            "interest": 19481.04,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 19726.03,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 244.98999999999796
+        },
+        {
+          "date": "2022-11-13",
+          "expected": {
+            "interest": 19294.46,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 19726.03,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 431.5699999999997
+        },
+        {
+          "date": "2022-12-13",
+          "expected": {
+            "interest": 19262.72,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 19726.03,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 463.3099999999977
+        },
+        {
+          "date": "2023-01-12",
+          "expected": {
+            "interest": 19213.23,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 19726.03,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 512.7999999999993
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "41",
+      "type": "SIMPLE",
+      "rate_type": "FLOAT",
+      "max_difference": 80114.58000000007,
+      "passed": false,
+      "matched_dates": 1,
+      "examples": [
+        {
+          "date": "2023-06-23",
+          "expected": {
+            "interest": 3160981.31,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 3241095.89,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 80114.58000000007
+        },
+        {
+          "date": "2023-12-23",
+          "expected": {
+            "interest": 3194497.71,
+            "principal": 50000000.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 3258904.11,
+            "principal": 50000000.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 64406.39999999991
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "42",
+      "type": "SIMPLE",
+      "rate_type": "FLOAT",
+      "max_difference": 10654.250000000015,
+      "passed": false,
+      "matched_dates": 0,
+      "examples": [
+        {
+          "date": "2022-09-23",
+          "expected": {
+            "interest": 133178.23,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 122523.98,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 10654.250000000015
+        },
+        {
+          "date": "2022-10-23",
+          "expected": {
+            "interest": 118638.54,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 118571.59,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 66.94999999999709
+        },
+        {
+          "date": "2022-11-23",
+          "expected": {
+            "interest": 119379.21,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 122523.98,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 3144.7699999999895
+        },
+        {
+          "date": "2022-12-23",
+          "expected": {
+            "interest": 115161.21,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 118571.59,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 3410.37999999999
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "43",
+      "type": "SIMPLE",
+      "rate_type": "FLOAT",
+      "max_difference": 81597.93999999994,
+      "passed": false,
+      "matched_dates": 0,
+      "examples": [
+        {
+          "date": "2022-12-23",
+          "expected": {
+            "interest": 1944061.64,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 1862463.7,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 81597.93999999994
+        },
+        {
+          "date": "2023-06-23",
+          "expected": {
+            "interest": 2969540.71,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 3041643.84,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 72103.12999999989
+        },
+        {
+          "date": "2023-12-23",
+          "expected": {
+            "interest": 3000390.41,
+            "principal": 50000000.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 3058356.16,
+            "principal": 50000000.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 57965.75
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "44",
+      "type": "SIMPLE",
+      "rate_type": "FLOAT",
+      "max_difference": 129.73000000000047,
+      "passed": false,
+      "matched_dates": 1,
+      "examples": [
+        {
+          "date": "2022-10-01",
+          "expected": {
+            "interest": 5234.38,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 5342.47,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 108.09000000000015
+        },
+        {
+          "date": "2022-11-01",
+          "expected": {
+            "interest": 5408.86,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 5520.55,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 111.69000000000051
+        },
+        {
+          "date": "2022-12-01",
+          "expected": {
+            "interest": 5234.38,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 5342.47,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 108.09000000000015
+        },
+        {
+          "date": "2023-01-01",
+          "expected": {
+            "interest": 5390.82,
+            "principal": 500000.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 5520.55,
+            "principal": 500000.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 129.73000000000047
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "45",
+      "type": "SIMPLE",
+      "rate_type": "FLOAT",
+      "max_difference": 457.58000000000175,
+      "passed": false,
+      "matched_dates": 0,
+      "examples": [
+        {
+          "date": "2023-01-01",
+          "expected": {
+            "interest": 26789.0,
+            "principal": 500000.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 27246.58,
+            "principal": 500000.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 457.58000000000175
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "46",
+      "type": "SIMPLE",
+      "rate_type": "FIXED",
+      "max_difference": 0.0,
+      "passed": true,
+      "matched_dates": 1,
+      "examples": [],
+      "warnings": []
+    },
+    {
+      "id": "47",
+      "type": "ANN",
+      "rate_type": "FIXED",
+      "max_difference": 400.7399999999998,
+      "passed": false,
+      "matched_dates": 0,
+      "examples": [
+        {
+          "date": "2022-09-25",
+          "expected": {
+            "interest": 10218.53,
+            "principal": 149484.03,
+            "prepayment": 0.0,
+            "subsidy": 7519.41
+          },
+          "actual": {
+            "interest": 10218.53,
+            "principal": 149484.03,
+            "prepayment": 0.0,
+            "subsidy": 7663.9
+          },
+          "max_difference": 144.48999999999978
+        },
+        {
+          "date": "2022-10-25",
+          "expected": {
+            "interest": 9151.72,
+            "principal": 150550.84,
+            "prepayment": 0.0,
+            "subsidy": 6463.05
+          },
+          "actual": {
+            "interest": 9151.72,
+            "principal": 150550.84,
+            "prepayment": 0.0,
+            "subsidy": 6863.79
+          },
+          "max_difference": 400.7399999999998
+        },
+        {
+          "date": "2022-11-25",
+          "expected": {
+            "interest": 8689.59,
+            "principal": 151012.98,
+            "prepayment": 0.0,
+            "subsidy": 6129.02
+          },
+          "actual": {
+            "interest": 8689.59,
+            "principal": 151012.97,
+            "prepayment": 0.0,
+            "subsidy": 6517.19
+          },
+          "max_difference": 388.16999999999916
+        },
+        {
+          "date": "2022-12-25",
+          "expected": {
+            "interest": 7664.56,
+            "principal": 152038.01,
+            "prepayment": 0.0,
+            "subsidy": 5375.48
+          },
+          "actual": {
+            "interest": 7664.56,
+            "principal": 152038.0,
+            "prepayment": 0.0,
+            "subsidy": 5748.42
+          },
+          "max_difference": 372.9400000000005
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "48",
+      "type": "ANN",
+      "rate_type": "FIXED",
+      "max_difference": 400.7399999999998,
+      "passed": false,
+      "matched_dates": 0,
+      "examples": [
+        {
+          "date": "2022-09-25",
+          "expected": {
+            "interest": -10218.53,
+            "principal": -149484.03,
+            "prepayment": 0.0,
+            "subsidy": -7519.41
+          },
+          "actual": {
+            "interest": -10218.53,
+            "principal": -149484.03,
+            "prepayment": 0.0,
+            "subsidy": -7663.9
+          },
+          "max_difference": 144.48999999999978
+        },
+        {
+          "date": "2022-10-25",
+          "expected": {
+            "interest": -9151.72,
+            "principal": -150550.84,
+            "prepayment": 0.0,
+            "subsidy": -6463.05
+          },
+          "actual": {
+            "interest": -9151.72,
+            "principal": -150550.84,
+            "prepayment": 0.0,
+            "subsidy": -6863.79
+          },
+          "max_difference": 400.7399999999998
+        },
+        {
+          "date": "2022-11-25",
+          "expected": {
+            "interest": -8689.59,
+            "principal": -151012.98,
+            "prepayment": 0.0,
+            "subsidy": -6129.02
+          },
+          "actual": {
+            "interest": -8689.59,
+            "principal": -151012.97,
+            "prepayment": 0.0,
+            "subsidy": -6517.19
+          },
+          "max_difference": 388.16999999999916
+        },
+        {
+          "date": "2022-12-25",
+          "expected": {
+            "interest": -7664.56,
+            "principal": -152038.01,
+            "prepayment": 0.0,
+            "subsidy": -5375.48
+          },
+          "actual": {
+            "interest": -7664.56,
+            "principal": -152038.0,
+            "prepayment": 0.0,
+            "subsidy": -5748.42
+          },
+          "max_difference": 372.9400000000005
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "49",
+      "type": "ANN",
+      "rate_type": "FIXED",
+      "max_difference": 67.03,
+      "passed": false,
+      "matched_dates": 1,
+      "examples": [
+        {
+          "date": "2022-10-07",
+          "expected": {
+            "interest": 4529.92,
+            "principal": 129316.79,
+            "prepayment": 0.0,
+            "subsidy": 57.88
+          },
+          "actual": {
+            "interest": 4529.92,
+            "principal": 129316.78,
+            "prepayment": 0.0,
+            "subsidy": 75.5
+          },
+          "max_difference": 17.619999999999997
+        },
+        {
+          "date": "2022-11-07",
+          "expected": {
+            "interest": 4021.93,
+            "principal": 129824.77,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 4021.93,
+            "principal": 129824.77,
+            "prepayment": 0.0,
+            "subsidy": 67.03
+          },
+          "max_difference": 67.03
+        },
+        {
+          "date": "2022-12-07",
+          "expected": {
+            "interest": 3251.96,
+            "principal": 130594.74,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 3251.96,
+            "principal": 130594.74,
+            "prepayment": 0.0,
+            "subsidy": 54.2
+          },
+          "max_difference": 54.2
+        },
+        {
+          "date": "2023-01-07",
+          "expected": {
+            "interest": 2694.86,
+            "principal": 131151.84,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 2694.86,
+            "principal": 131151.84,
+            "prepayment": 0.0,
+            "subsidy": 44.91
+          },
+          "max_difference": 44.91
+        }
+      ],
+      "warnings": [
+        "Есть behavior_model_params без явного CPR: параметры внешней модели поведения не интерпретируются как CPR"
+      ]
+    },
+    {
+      "id": "51",
+      "type": "ANN",
+      "rate_type": "FIXED",
+      "max_difference": 36592.28,
+      "passed": false,
+      "matched_dates": 0,
+      "examples": [
+        {
+          "date": "2022-09-01",
+          "expected": {
+            "interest": 0.0,
+            "principal": 0.0,
+            "prepayment": 805.63,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 0.0,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 805.63
+        },
+        {
+          "date": "2022-09-03",
+          "expected": {
+            "interest": 3201.65,
+            "principal": 16592.4,
+            "prepayment": 0.0,
+            "subsidy": 2154.96
+          },
+          "actual": {
+            "interest": 3313.07,
+            "principal": 16588.71,
+            "prepayment": 0.0,
+            "subsidy": 2155.34
+          },
+          "max_difference": 111.42000000000007
+        },
+        {
+          "date": "2022-09-30",
+          "expected": {
+            "interest": 0.0,
+            "principal": 0.0,
+            "prepayment": 21961.84,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 0.0,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 21961.84
+        },
+        {
+          "date": "2022-10-03",
+          "expected": {
+            "interest": 2889.56,
+            "principal": 15517.52,
+            "prepayment": 0.0,
+            "subsidy": 1939.48
+          },
+          "actual": {
+            "interest": 3022.81,
+            "principal": 16878.97,
+            "prepayment": 0.0,
+            "subsidy": 1966.51
+          },
+          "max_difference": 1361.4500000000007
+        }
+      ],
+      "warnings": [
+        "Есть behavior_model_params без явного CPR: параметры внешней модели поведения не интерпретируются как CPR"
+      ]
+    },
+    {
+      "id": "52",
+      "type": "ANN",
+      "rate_type": "FIXED",
+      "max_difference": 6866.480000000003,
+      "passed": false,
+      "matched_dates": 0,
+      "examples": [
+        {
+          "date": "2022-09-13",
+          "expected": {
+            "interest": 2258.46,
+            "principal": 36958.79,
+            "prepayment": 6487.54,
+            "subsidy": 5000.86
+          },
+          "actual": {
+            "interest": 2258.46,
+            "principal": 36958.78,
+            "prepayment": 0.0,
+            "subsidy": 5000.86
+          },
+          "max_difference": 6487.54
+        },
+        {
+          "date": "2022-10-13",
+          "expected": {
+            "interest": 1935.64,
+            "principal": 36544.45,
+            "prepayment": 6818.68,
+            "subsidy": 4254.54
+          },
+          "actual": {
+            "interest": 1972.96,
+            "principal": 37244.28,
+            "prepayment": 0.0,
+            "subsidy": 4368.7
+          },
+          "max_difference": 6818.68
+        },
+        {
+          "date": "2022-11-13",
+          "expected": {
+            "interest": 1742.35,
+            "principal": 35859.42,
+            "prepayment": 5541.87,
+            "subsidy": 3792.69
+          },
+          "actual": {
+            "interest": 1817.3,
+            "principal": 37399.94,
+            "prepayment": 0.0,
+            "subsidy": 4024.03
+          },
+          "max_difference": 5541.87
+        },
+        {
+          "date": "2022-12-13",
+          "expected": {
+            "interest": 1447.95,
+            "principal": 35348.34,
+            "prepayment": 6569.42,
+            "subsidy": 3148.22
+          },
+          "actual": {
+            "interest": 1543.5,
+            "principal": 37673.74,
+            "prepayment": 0.0,
+            "subsidy": 3417.75
+          },
+          "max_difference": 6569.42
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "53",
+      "type": "ANN",
+      "rate_type": "FIXED",
+      "max_difference": 6993.5999999999985,
+      "passed": false,
+      "matched_dates": 0,
+      "examples": [
+        {
+          "date": "2022-09-13",
+          "expected": {
+            "interest": -2305.82,
+            "principal": -36937.44,
+            "prepayment": -6630.79,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": -2305.82,
+            "principal": -36937.43,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 6630.79
+        },
+        {
+          "date": "2022-10-13",
+          "expected": {
+            "interest": -1975.51,
+            "principal": -36513.84,
+            "prepayment": -6941.47,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": -2014.46,
+            "principal": -37228.79,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 6941.47
+        },
+        {
+          "date": "2022-10-20",
+          "expected": {
+            "interest": 0.0,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": -9198.4
+          },
+          "actual": {
+            "interest": 0.0,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": -9149.37
+          },
+          "max_difference": 49.029999999998836
+        },
+        {
+          "date": "2022-11-13",
+          "expected": {
+            "interest": -1777.59,
+            "principal": -35817.14,
+            "prepayment": -5645.23,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": -1855.64,
+            "principal": -37387.61,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 5645.23
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "54",
+      "type": "ANN",
+      "rate_type": "FIXED",
+      "max_difference": 6993.5999999999985,
+      "passed": false,
+      "matched_dates": 0,
+      "examples": [
+        {
+          "date": "2022-09-13",
+          "expected": {
+            "interest": 2305.82,
+            "principal": 36937.44,
+            "prepayment": 6630.79,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 2305.82,
+            "principal": 36937.43,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 6630.79
+        },
+        {
+          "date": "2022-10-13",
+          "expected": {
+            "interest": 1975.51,
+            "principal": 36513.84,
+            "prepayment": 6941.47,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 2014.46,
+            "principal": 37228.79,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 6941.47
+        },
+        {
+          "date": "2022-10-20",
+          "expected": {
+            "interest": 0.0,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 9198.4
+          },
+          "actual": {
+            "interest": 0.0,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 9149.37
+          },
+          "max_difference": 49.029999999998836
+        },
+        {
+          "date": "2022-11-13",
+          "expected": {
+            "interest": 1777.59,
+            "principal": 35817.14,
+            "prepayment": 5645.23,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 1855.64,
+            "principal": 37387.61,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 5645.23
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "55",
+      "type": "ANN",
+      "rate_type": "FIXED",
+      "max_difference": 19912.19,
+      "passed": false,
+      "matched_dates": 0,
+      "examples": [
+        {
+          "date": "2022-09-13",
+          "expected": {
+            "interest": 2305.82,
+            "principal": 36937.44,
+            "prepayment": 6630.79,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 2305.82,
+            "principal": 36937.43,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 6630.79
+        },
+        {
+          "date": "2022-10-13",
+          "expected": {
+            "interest": 1975.51,
+            "principal": 36513.84,
+            "prepayment": 6941.47,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 2014.46,
+            "principal": 37228.79,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 6941.47
+        },
+        {
+          "date": "2022-11-13",
+          "expected": {
+            "interest": 1777.59,
+            "principal": 35817.14,
+            "prepayment": 5645.23,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 1855.64,
+            "principal": 37387.61,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 5645.23
+        },
+        {
+          "date": "2022-11-20",
+          "expected": {
+            "interest": 0.0,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 22267.69
+          },
+          "actual": {
+            "interest": 0.0,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 2355.5
+          },
+          "max_difference": 19912.19
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "56",
+      "type": "RGM",
+      "rate_type": "FLOAT",
+      "max_difference": 1233.9,
+      "passed": false,
+      "matched_dates": 1,
+      "examples": [
+        {
+          "date": "2022-09-07",
+          "expected": {
+            "interest": 13873.06,
+            "principal": 130884.66,
+            "prepayment": 0.0,
+            "subsidy": 10903.95
+          },
+          "actual": {
+            "interest": 13873.06,
+            "principal": 130884.66,
+            "prepayment": 0.0,
+            "subsidy": 9871.21
+          },
+          "max_difference": 1032.7400000000016
+        },
+        {
+          "date": "2022-11-07",
+          "expected": {
+            "interest": 9228.92,
+            "principal": 130884.66,
+            "prepayment": 0.0,
+            "subsidy": 7363.8
+          },
+          "actual": {
+            "interest": 9404.33,
+            "principal": 130884.66,
+            "prepayment": 0.0,
+            "subsidy": 7403.41
+          },
+          "max_difference": 175.40999999999985
+        },
+        {
+          "date": "2022-12-07",
+          "expected": {
+            "interest": 7443.11,
+            "principal": 130884.66,
+            "prepayment": 0.0,
+            "subsidy": 5829.13
+          },
+          "actual": {
+            "interest": 7584.14,
+            "principal": 130884.66,
+            "prepayment": 0.0,
+            "subsidy": 5970.49
+          },
+          "max_difference": 141.35999999999967
+        },
+        {
+          "date": "2023-01-07",
+          "expected": {
+            "interest": 6149.69,
+            "principal": 130884.66,
+            "prepayment": 0.0,
+            "subsidy": 4814.86
+          },
+          "actual": {
+            "interest": 6269.55,
+            "principal": 130884.66,
+            "prepayment": 0.0,
+            "subsidy": 4935.61
+          },
+          "max_difference": 120.75
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "57",
+      "type": "RGM",
+      "rate_type": "FIXED",
+      "max_difference": 344.61,
+      "passed": false,
+      "matched_dates": 7,
+      "examples": [
+        {
+          "date": "2023-04-07",
+          "expected": {
+            "interest": 0.0,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 0.0,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 344.6
+          },
+          "max_difference": 344.6
+        },
+        {
+          "date": "2023-04-30",
+          "expected": {
+            "interest": 1181.19,
+            "principal": 130884.66,
+            "prepayment": 0.0,
+            "subsidy": 600.28
+          },
+          "actual": {
+            "interest": 1181.19,
+            "principal": 130884.68000000001,
+            "prepayment": 0.0,
+            "subsidy": 255.67
+          },
+          "max_difference": 344.61
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "58",
+      "type": "RGM",
+      "rate_type": "FIXED",
+      "max_difference": 1144.97,
+      "passed": false,
+      "matched_dates": 1,
+      "examples": [
+        {
+          "date": "2022-10-07",
+          "expected": {
+            "interest": 4593.51,
+            "principal": 130884.66,
+            "prepayment": 0.0,
+            "subsidy": 7714.67
+          },
+          "actual": {
+            "interest": 4593.51,
+            "principal": 130884.66,
+            "prepayment": 0.0,
+            "subsidy": 7756.26
+          },
+          "max_difference": 41.590000000000146
+        },
+        {
+          "date": "2022-11-07",
+          "expected": {
+            "interest": 4068.54,
+            "principal": 130884.66,
+            "prepayment": 0.0,
+            "subsidy": 6712.07
+          },
+          "actual": {
+            "interest": 4068.54,
+            "principal": 130884.66,
+            "prepayment": 0.0,
+            "subsidy": 6869.83
+          },
+          "max_difference": 157.76000000000022
+        },
+        {
+          "date": "2022-12-07",
+          "expected": {
+            "interest": 3281.08,
+            "principal": 130884.66,
+            "prepayment": 0.0,
+            "subsidy": 5408.57
+          },
+          "actual": {
+            "interest": 3281.08,
+            "principal": 130884.66,
+            "prepayment": 0.0,
+            "subsidy": 5540.19
+          },
+          "max_difference": 131.6199999999999
+        },
+        {
+          "date": "2023-01-07",
+          "expected": {
+            "interest": 2712.36,
+            "principal": 130884.66,
+            "prepayment": 0.0,
+            "subsidy": 4456.24
+          },
+          "actual": {
+            "interest": 2712.36,
+            "principal": 130884.66,
+            "prepayment": 0.0,
+            "subsidy": 4579.89
+          },
+          "max_difference": 123.65000000000055
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "59",
+      "type": "SIMPLE",
+      "rate_type": "FIXED",
+      "max_difference": 23504.57,
+      "passed": false,
+      "matched_dates": 88,
+      "examples": [
+        {
+          "date": "2022-09-30",
+          "expected": {
+            "interest": 1531421.89,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "actual": {
+            "interest": 1530893.84,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 0.0
+          },
+          "max_difference": 528.0499999998137
+        },
+        {
+          "date": "2024-01-10",
+          "expected": {
+            "interest": 0.0,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 24221.69
+          },
+          "actual": {
+            "interest": 0.0,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 24268.79
+          },
+          "max_difference": 47.10000000000218
+        },
+        {
+          "date": "2025-01-10",
+          "expected": {
+            "interest": 0.0,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 24288.05
+          },
+          "actual": {
+            "interest": 0.0,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 24240.96
+          },
+          "max_difference": 47.090000000000146
+        },
+        {
+          "date": "2028-01-10",
+          "expected": {
+            "interest": 0.0,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 24221.69
+          },
+          "actual": {
+            "interest": 0.0,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 24268.79
+          },
+          "max_difference": 47.10000000000218
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "60",
+      "type": "SIMPLE",
+      "rate_type": "FLOAT",
+      "max_difference": 3800047.18,
+      "passed": false,
+      "matched_dates": 0,
+      "examples": [
+        {
+          "date": "2022-09-21",
+          "expected": {
+            "interest": 0.0,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 56810.77
+          },
+          "actual": {
+            "interest": 0.0,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 57460.76
+          },
+          "max_difference": 649.9900000000052
+        },
+        {
+          "date": "2022-10-21",
+          "expected": {
+            "interest": 0.0,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 54632.2
+          },
+          "actual": {
+            "interest": 0.0,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 55607.19
+          },
+          "max_difference": 974.9900000000052
+        },
+        {
+          "date": "2022-11-21",
+          "expected": {
+            "interest": 0.0,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 56453.27
+          },
+          "actual": {
+            "interest": 0.0,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 57460.76
+          },
+          "max_difference": 1007.4900000000052
+        },
+        {
+          "date": "2022-12-21",
+          "expected": {
+            "interest": 0.0,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 54527.2
+          },
+          "actual": {
+            "interest": 0.0,
+            "principal": 0.0,
+            "prepayment": 0.0,
+            "subsidy": 55607.19
+          },
+          "max_difference": 1079.9900000000052
+        }
+      ],
+      "warnings": []
+    }
+  ],
+  "tolerance": 0.02,
+  "scope": "Денежные потоки; в эталонном CSV поля PV пусты.",
+  "limitations": [
+    "В архиве отсутствует кривая прогнозного CBKEY1M, использованная для меняющихся будущих фиксаций эталона. Учебный режим использует последнюю известную КС.",
+    "Числовые behavior_model_params без спецификации модели не превращаются в произвольный CPR.",
+    "Контрольный результат не используется как вход калькулятора или таблица ответов."
+  ]
+}

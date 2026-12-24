@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#ffffff" />
+    <meta
+      name="description"
+      content="Локальный расчёт денежных потоков и факторный анализ изменения экономического капитала."
+    />
+    <title>Экономический капитал</title>
+    <link rel="stylesheet" href="/font.css" />
+    <link rel="stylesheet" href="/style.css" />
+    <script type="module" src="/app.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">К содержанию</a>
+    <header class="header">
+      <a class="brand" href="#analysis">Экономический капитал</a>
+      <nav aria-label="Разделы">
+        <a href="#analysis">Анализ</a><a href="#portfolio">Портфель</a
+        ><a href="#curves">Кривые</a><a href="#history">История</a>
+      </nav>
+      <a class="export-project" href="/api/export?kind=project"
+        >Скачать проект</a
+      >
+    </header>
+    <div id="notice" class="notice" role="alert" hidden></div>
+    <aside id="job" class="job" aria-live="polite" hidden>
+      <div>
+        <strong id="job-label">Расчёт</strong><span id="job-message"></span>
+      </div>
+      <progress id="job-progress" max="1" value="0"></progress>
+      <button id="cancel" class="quiet">Отменить</button>
+    </aside>
+    <main id="main" tabindex="-1">
+      <p class="muted">Загружаем локальный проект…</p>
+    </main>
+    <dialog id="dialog"><div id="dialog-content"></div></dialog>
+    <footer>
+      Учебный прототип. Источники и допущения указаны рядом с результатами.
+    </footer>
+  </body>
+</html>
